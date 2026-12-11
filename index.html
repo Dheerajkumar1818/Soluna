@@ -25,6 +25,7 @@
     <symbol id="icon-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 8-3 8-3 10h18c0-2-3-2-3-10m-8 13h4"/></symbol>
     <symbol id="icon-people" viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3m2-17a3 3 0 0 1 0 6m1 4a5 5 0 0 1 3 5v2"/></symbol>
     <symbol id="icon-chat" viewBox="0 0 24 24"><path d="M21 11a8 8 0 0 1-8 8H5l-3 3 1.5-7A8 8 0 1 1 21 11Zm-14 0h.1m4 0h.1m4 0h.1"/></symbol>
+    <symbol id="icon-errorlog" viewBox="0 0 24 24"><path d="M5 3h8a2 2 0 0 1 2 2v6.2M15 20H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2"/><path d="M7 3v17M10 8h3M10 12h2"/><circle cx="17.5" cy="16.5" r="4.5" style="stroke:var(--icon-accent,currentColor)"/><path d="m15.8 14.8 3.4 3.4m0-3.4-3.4 3.4" style="stroke:var(--icon-accent,currentColor)"/></symbol>
     <symbol id="icon-alert" viewBox="0 0 24 24"><path d="M10.4 4.5 2.8 18A1.3 1.3 0 0 0 4 20h16a1.3 1.3 0 0 0 1.2-2L13.6 4.5a1.8 1.8 0 0 0-3.2 0ZM12 9v4m0 3v.1"/></symbol>
     <symbol id="icon-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18M8 14h.1m4 0h.1m4 0h.1M8 17h.1m4 0h.1m4 0h.1"/></symbol>
     <symbol id="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
@@ -50,7 +51,7 @@
   </svg>
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="#home" aria-label="Soluna home"><img class="logo" src="assets/soluna-emblem.png" alt="" width="420" height="236"><span>Soluna</span><small>Two Minds. One Mission.</small></a>
+      <a class="brand" href="#home" aria-label="Soluna home"><img class="logo" src="assets/soluna-emblem.png" alt="" width="420" height="236"><span>Soluna</span></a>
       <button class="mobile-menu" id="mobileMenu" aria-expanded="false" aria-controls="siteNav" type="button">☰ <span>Menu</span></button>
       <nav class="site-nav" id="siteNav" aria-label="Main navigation">
         <a class="nav-link" data-page="home" href="#home" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#icon-home"/></svg>Home</a>
@@ -60,7 +61,7 @@
         <a class="nav-link" data-page="weekly-plan" href="#weekly-plan"><svg class="icon" aria-hidden="true"><use href="#icon-calendar"/></svg>Planner</a>
         <a class="nav-link" data-page="quote-archive" href="#quote-archive" hidden>Quote Archive</a>
         <a class="nav-link" data-page="duo-discussion" href="#duo-discussion" hidden><svg class="icon" aria-hidden="true"><use href="#icon-chat"/></svg>Duo Discussion</a>
-        <a class="nav-link" data-page="error-log" href="#error-log"><svg class="icon" aria-hidden="true"><use href="#icon-alert"/></svg>Error Log</a>
+        <a class="nav-link" data-page="error-log" href="#error-log"><svg class="icon" aria-hidden="true"><use href="#icon-errorlog"/></svg>Error Log</a>
         <a class="nav-link" data-page="mains" href="#mains" hidden><svg class="icon" aria-hidden="true"><use href="#icon-notebook"/></svg>Mains Answer Writing</a>
         <a class="nav-link" data-page="manage-duo" href="#manage-duo" hidden><svg class="icon" aria-hidden="true"><use href="#icon-people"/></svg>Manage Duo</a>
         <a class="nav-link" data-page="manage-account" href="#manage-account"><svg class="icon" aria-hidden="true"><use href="#icon-shield"/></svg>Manage Account</a>
@@ -73,7 +74,7 @@
       <button class="practice-focus" id="practiceFocus" type="button" aria-label="Hide sidebar" aria-controls="siteNav" aria-pressed="false" title="Hide sidebar">☰</button>
       <div class="top-copy"><p class="eyebrow" id="pageEyebrow">BPSC PREPARATION STUDIO</p><strong id="pageTitle">Study Dashboard</strong><small id="practiceCrumb" hidden></small></div>
       <div class="header-actions">
-        <label id="groupPicker" class="group-picker" hidden><span>Study space</span><select id="activeStudySpace" aria-label="Active study space"></select></label>
+        <label id="groupPicker" class="group-picker" hidden><svg class="icon" aria-hidden="true"><use href="#icon-people"/></svg><span>Study space</span><select id="activeStudySpace" aria-label="Active study space"></select></label>
         <div class="mode-picker practice-mode" role="group" aria-label="Practice mode"><button type="button" data-mode="individual">Individual</button><button type="button" data-mode="duo">Duo</button></div>
         <button class="theme-switch" type="button" aria-label="Night theme" aria-pressed="false">
           <span class="day-icon"><svg class="icon" aria-hidden="true"><use href="#icon-sun"/></svg></span>

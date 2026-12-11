@@ -468,3 +468,29 @@ body[data-mode='duo'] #dashboard .board-heading { display: none; }
   .chat-shell .chat-delete span { display: none; }
   .chat-shell .chat-delete { padding: 4px 6px; }
 }
+
+/* ---------- Study space picker ---------- */
+.group-picker {
+  display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 5px 0 12px;
+  border: 1px solid var(--sp-border); border-radius: 14px; background: var(--sp-card); color: var(--ink);
+  box-shadow: 0 3px 10px #4a2f1a12;
+}
+[data-theme='night'] .group-picker { background: #141b44; border-color: #4b4185; box-shadow: 0 0 14px #6b4fd02e; }
+.group-picker > .icon { width: 18px; height: 18px; color: #6d45a5; }
+[data-theme='night'] .group-picker > .icon { color: #ffd34d; }
+.group-picker > span { font-size: .7rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+.group-picker select {
+  -webkit-appearance: none; appearance: none; max-width: min(190px, 42vw); height: 30px; padding: 0 30px 0 12px;
+  border: 0; border-radius: 10px; font: 700 .82rem/1 'Segoe UI', sans-serif; color: #fff; cursor: pointer;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5l5-5' fill='none' stroke='white' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E") right 11px center / 11px auto no-repeat, linear-gradient(120deg, #3f2384, #6d45a5);
+  text-overflow: ellipsis;
+}
+[data-theme='night'] .group-picker select { color: #1b1040; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5l5-5' fill='none' stroke='%231b1040' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E") right 11px center / 11px auto no-repeat, linear-gradient(120deg, #a27cf0, #ffd34d); }
+.group-picker select:focus-visible { outline: 2px solid #ffd34d; outline-offset: 2px; }
+.group-picker option { color: #24123f; background: #fffaf0; }
+@media (max-width: 520px) { .group-picker > span { display: none; } }
+
+/* ---------- Error Log icon accent ---------- */
+.nav-link[data-page='error-log'] { --icon-accent: #d93a4b; }
+[data-theme='night'] .nav-link[data-page='error-log'] { --icon-accent: #ff899a; }
+.nav-link[data-page='error-log'][aria-current='page'] { --icon-accent: currentColor; }
